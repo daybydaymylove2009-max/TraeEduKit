@@ -1,0 +1,11 @@
+{
+  "name": "Summary",
+  "version": "1.0.0",
+  "description": "Generate end-of-session recap with progress updates and next session suggestions.",
+  "category": "tracking",
+  "dependencies": [],
+  "related_skills": ["05_Track_Progress", "05_Track_SaveProgress"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "summary", "session", "recap"]
+}

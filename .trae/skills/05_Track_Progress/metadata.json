@@ -1,0 +1,11 @@
+{
+  "name": "Progress",
+  "version": "1.0.0",
+  "description": "Show knowledge dashboard with learning progress, weak areas, and review schedules.",
+  "category": "tracking",
+  "dependencies": [],
+  "related_skills": ["05_Track_SaveProgress", "05_Track_Summary"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "progress", "dashboard", "tracking"]
+}

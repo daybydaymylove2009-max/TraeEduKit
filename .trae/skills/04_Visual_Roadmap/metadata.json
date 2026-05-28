@@ -1,0 +1,11 @@
+{
+  "name": "Roadmap",
+  "version": "1.0.0",
+  "description": "Generate a visual learning roadmap with color-coded topic nodes and prerequisite arrows.",
+  "category": "visualization",
+  "dependencies": [],
+  "related_skills": ["04_Visual_Ascii", "05_Track_Progress"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "roadmap", "visual", "learning-path"]
+}

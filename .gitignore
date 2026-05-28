@@ -1,0 +1,45 @@
+# Education DB (user-specific, not for repo)
+.trae/education/
+.trae/checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Backup files from atomic writes
+*.bak
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project-local generated files
+docs/*-analysis.md
+memory/knowledge_gaps.md
+
+# Test directories (examples only)
+test_python/
+test_js/
+test_cpp/
+test_go/
+test_haskell/
+test_matlab/
+test_erlang/
+test_fortran/
+test_elixir/
+test_lua/

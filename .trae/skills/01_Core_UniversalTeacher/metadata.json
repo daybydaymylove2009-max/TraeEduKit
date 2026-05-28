@@ -1,0 +1,11 @@
+{
+  "name": "Universal Teacher",
+  "version": "1.0.0",
+  "description": "Core teaching skill for any topic. Provides adaptive, analogy-first, Socratic teaching.",
+  "category": "core",
+  "dependencies": [],
+  "related_skills": ["02_Learn_TeachMe", "02_Learn_AskTeacher", "02_Learn_AutoTeach"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "teaching", "pedagogy", "core"]
+}

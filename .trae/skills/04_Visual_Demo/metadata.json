@@ -1,0 +1,11 @@
+{
+  "name": "Demo",
+  "version": "1.0.0",
+  "description": "Create interactive animated visualizations as self-contained HTML files.",
+  "category": "visualization",
+  "dependencies": [],
+  "related_skills": ["04_Visual_Ascii", "04_Visual_Excalidraw"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "animation", "interactive", "demo", "visual"]
+}

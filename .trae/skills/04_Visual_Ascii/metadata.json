@@ -1,0 +1,11 @@
+{
+  "name": "ASCII Diagram",
+  "version": "1.0.0",
+  "description": "Create ASCII art diagrams rendered inline for quick visual explanations.",
+  "category": "visualization",
+  "dependencies": [],
+  "related_skills": ["04_Visual_Compare", "04_Visual_Roadmap", "04_Visual_Demo"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "ascii", "diagram", "visual"]
+}

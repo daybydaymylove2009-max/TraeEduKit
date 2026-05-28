@@ -1,0 +1,11 @@
+{
+  "name": "Init Edu",
+  "version": "1.0.0",
+  "description": "Initialize educational environment with global DB, student profile, and project-local tracking.",
+  "category": "meta",
+  "dependencies": [],
+  "related_skills": ["05_Track_Progress", "05_Track_SaveProgress"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "init", "setup", "database"]
+}

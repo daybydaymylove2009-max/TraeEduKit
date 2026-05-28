@@ -1,0 +1,11 @@
+{
+  "name": "Challenge",
+  "version": "1.0.0",
+  "description": "Generate mini-tasks or practice exercises on the current topic.",
+  "category": "practice",
+  "dependencies": ["01_Core_UniversalTeacher"],
+  "related_skills": ["03_Practice_QuizMe", "02_Learn_AutoTeach"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "exercise", "coding", "hands-on"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Auto Teach",
+  "version": "1.0.0",
+  "description": "Automatically analyze, annotate, and explain source code when a file is opened or modified.",
+  "category": "learning",
+  "dependencies": ["01_Core_UniversalTeacher"],
+  "related_skills": ["02_Learn_TeachMe", "03_Practice_QuizMe"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "auto-analysis", "code-annotation", "learning"]
+}

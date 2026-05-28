@@ -1,0 +1,11 @@
+{
+  "name": "Save Progress",
+  "version": "1.0.0",
+  "description": "Checkpoint progress mid-session without ending the session.",
+  "category": "tracking",
+  "dependencies": [],
+  "related_skills": ["05_Track_Progress", "05_Track_Summary"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "save", "checkpoint", "progress"]
+}

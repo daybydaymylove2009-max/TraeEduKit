@@ -1,0 +1,11 @@
+{
+  "name": "Flashcards",
+  "version": "1.0.0",
+  "description": "Generate Anki-style flashcards from studied topics for review and self-study.",
+  "category": "practice",
+  "dependencies": ["01_Core_UniversalTeacher"],
+  "related_skills": ["03_Practice_QuizMe"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "flashcards", "review", "anki", "spaced-repetition"]
+}

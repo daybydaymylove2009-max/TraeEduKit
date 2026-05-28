@@ -1,0 +1,11 @@
+{
+  "name": "Quiz Me",
+  "version": "1.0.0",
+  "description": "Test understanding with adaptive quizzes on any topic.",
+  "category": "practice",
+  "dependencies": ["01_Core_UniversalTeacher"],
+  "related_skills": ["03_Practice_Challenge", "03_Practice_Flashcards", "05_Track_Progress"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "quiz", "testing", "adaptive"]
+}

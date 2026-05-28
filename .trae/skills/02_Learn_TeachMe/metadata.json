@@ -1,0 +1,11 @@
+{
+  "name": "Teach Me",
+  "version": "1.0.0",
+  "description": "Get a structured lesson on any topic with comprehensive explanation and structure.",
+  "category": "learning",
+  "dependencies": ["01_Core_UniversalTeacher"],
+  "related_skills": ["02_Learn_AutoTeach", "02_Learn_AskTeacher"],
+  "last_updated": "2026-05-28",
+  "author": "EduSkill Team",
+  "tags": ["education", "learning", "structured-lesson", "teaching"]
+}
